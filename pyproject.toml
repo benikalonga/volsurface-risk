@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "volsurface-risk"
+version = "0.1.0"
+description = "Equity derivatives pricing, arbitrage-aware volatility surfaces, Heston calibration and full-revaluation portfolio risk."
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.24", "scipy>=1.10", "fastapi>=0.110", "uvicorn>=0.27"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27"]
+
+[tool.setuptools]
+packages = ["volsurface"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
